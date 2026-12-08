@@ -544,7 +544,7 @@ details[open] summary::before {
 
 .pub-award a {
     color: inherit;
-    text-decoration: underline;
+    text-decoration: none;
 }
 
 .pub-media-wrap {

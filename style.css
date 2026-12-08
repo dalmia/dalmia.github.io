@@ -542,6 +542,11 @@ details[open] summary::before {
     font-size: 12px;
 }
 
+.pub-award a {
+    color: inherit;
+    text-decoration: none;
+}
+
 .pub-media-wrap {
     display: inline-block;
     position: relative;

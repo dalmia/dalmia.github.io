@@ -807,6 +807,11 @@ header {
     margin-bottom: 3px;
 }
 
+/* space above and below the bullet lists in the tools section */
+.pdesc .role-detail {
+    margin: 12px 0;
+}
+
 .nav-navigation ul li.nav-cta a {
     background-color: #900;
     color: #fff;

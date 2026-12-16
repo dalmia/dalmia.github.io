@@ -450,6 +450,15 @@ details[open] summary::before {
     border: 1px solid #999;
 }
 
+/* on a phone the logo goes above the text so the text gets the full width */
+@media (max-width: 768px) {
+    .project {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
+
 .updates-list {
     margin-bottom: 10px;
 }
@@ -796,6 +805,11 @@ header {
 
 .role-detail li {
     margin-bottom: 3px;
+}
+
+/* space above and below the bullet lists in the tools section */
+.pdesc .role-detail {
+    margin: 12px 0;
 }
 
 .nav-navigation ul li.nav-cta a {
